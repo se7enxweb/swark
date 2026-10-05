@@ -38,7 +38,7 @@ class SwarkVariableNamesOperator extends SwarkOperator
             }
         }
 
-        $variableNamesText = implode( $variableNames, ', ' );
+        $variableNamesText = implode( ', ', $variableNames );
         if ( $namedParameters['in_debug'] )
         {
             eZDebug::writeNotice( $variableNamesText, 'Variable names operator' );

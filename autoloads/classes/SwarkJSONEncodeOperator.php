@@ -135,11 +135,11 @@ class SwarkJSONEncodeOperator extends SwarkOperator
 
                 if ( $isDict )
                 {
-                    return '{' . implode( $result, ',' ) . '}';
+                    return '{' . implode( ',', $result ) . '}';
                 }
                 else
                 {
-                    return '[' . implode( $result, ',' ) . ']';
+                    return '[' . implode( ',', $result ) . ']';
                 }
             } break;
 
