@@ -148,3 +148,4 @@ Troubleshooting
    can contact Brookins Consulting through the support system:
    http://brookinsconsulting.com/contact
 
+**Official status:** Officially Supported for Exponential 6.

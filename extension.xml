@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="swark">
+    <metadata>
+        <name>swark</name>
+        <version>1.0.7</version>
+        <status>supported</status>
+        <copyright>Copyright (C) brookinsconsulting; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/swark</info_url>
+    </metadata>
+</extension>
