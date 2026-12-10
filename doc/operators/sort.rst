@@ -9,13 +9,18 @@ Usage
 ~~~~~
 ::
 
-    input|sort
+    input|sort( [flags] )
 
 Note that this operator assigns new keys to the output array.
 
 Parameters
 ~~~~~~~~~~
-None.
+=========  ======================================================================  ========
+Name       Description                                                             Required
+=========  ======================================================================  ========
+flags      PHP's sort flags: a number, or a name such as SORT_NUMERIC, SORT_STRING  No
+           or SORT_NATURAL. Empty: SORT_REGULAR.
+=========  ======================================================================  ========
 
 Examples
 ~~~~~~~~

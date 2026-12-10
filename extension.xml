@@ -2,7 +2,7 @@
 <extension name="swark">
     <metadata>
         <name>swark</name>
-        <version>1.0.7</version>
+        <version>1.0.8</version>
         <status>supported</status>
         <copyright>Copyright (C) brookinsconsulting; Copyright (C) 2026 7x</copyright>
         <license>as stated by the original authors</license>

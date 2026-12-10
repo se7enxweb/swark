@@ -23,12 +23,16 @@ class SwarkARSortOperator extends SwarkOperator
 {
     function __construct()
     {
-        parent::__construct( 'arsort' );
+        parent::__construct( 'arsort', 'flags=' );
     }
 
     static function execute( $operatorValue, $namedParameters )
     {
-        arsort( $operatorValue );
+        if ( !is_array( $operatorValue ) )
+        {
+            return $operatorValue;
+        }
+        arsort( $operatorValue, SwarkSortFlags::value( $namedParameters['flags'] ) );
         return $operatorValue;
     }
 }
