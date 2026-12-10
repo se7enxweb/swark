@@ -16,11 +16,21 @@
 /**
  * The optional flags parameter of the sort, asort and arsort operators: a number (PHP's sort flags) or the name of
  * one of PHP's sort constants, such as SORT_NUMERIC, SORT_STRING or SORT_NATURAL. Empty or unknown: SORT_REGULAR.
+ * An array whose elements are arrays is always sorted with SORT_REGULAR (element by element, the first one first):
+ * PHP cannot compare arrays as numbers or strings, and templates that sort array( count, node ) pairs with
+ * arsort( SORT_NUMERIC ) were sorted that way before 1.0.8 too.
  */
 class SwarkSortFlags
 {
-    static function value( $flags )
+    static function value( $flags, $array = array() )
     {
+        foreach ( $array as $element )
+        {
+            if ( is_array( $element ) || is_object( $element ) )
+            {
+                return SORT_REGULAR;
+            }
+        }
         if ( is_int( $flags ) || ( is_string( $flags ) && ctype_digit( $flags ) ) )
         {
             return (int)$flags;

@@ -32,7 +32,7 @@ class SwarkASortOperator extends SwarkOperator
         {
             return $operatorValue;
         }
-        asort( $operatorValue, SwarkSortFlags::value( $namedParameters['flags'] ) );
+        asort( $operatorValue, SwarkSortFlags::value( $namedParameters['flags'], $operatorValue ) );
         return $operatorValue;
     }
 }
